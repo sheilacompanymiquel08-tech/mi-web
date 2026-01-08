@@ -204,7 +204,7 @@ const irA = (ruta: string) => {
 
                   <CardContent className=" flex aspect-3/4 items-center justify-center p-0 bg-gray-50">
                   <img
-                      src={`/ilustraciones/${photos[index]}.jpg`}
+                      src={`/mi-web/ilustraciones/${photos[index]}.jpg`}
                       alt={`Ilustración ${index + 1}`}
                       className="w-full h-full object-cover"
                   />

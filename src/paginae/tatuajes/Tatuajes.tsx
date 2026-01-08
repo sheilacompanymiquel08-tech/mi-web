@@ -199,7 +199,7 @@ return (
     <CardContent className="p-0">
             <div className="relative w-full aspect-4/5 overflow-hidden rounded-2xl bg-gray-100 shadow-md hover:shadow-xl transition-shadow duration-300">
                 <img
-                    src={`/tatuajes/${tattoo.img}.jpg`}
+                    src={`/mi-web/tatuajes/${tattoo.img}.jpg`}
                     alt={`Tatuaje ${tattoo.id}`}
                     className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
                     onError={(e) => {
@@ -271,7 +271,7 @@ return (
                 
 
           <img 
-              src={`/tatuajes/${tattoos[currentImageIndex].img}.jpg` } 
+              src={`/mi-web/tatuajes/${tattoos[currentImageIndex].img}.jpg` } 
               alt=" Tatuaje detalle " 
               className="max-h-[70vh] w-auto object-contain rounded-md shadow-2xl"
           />

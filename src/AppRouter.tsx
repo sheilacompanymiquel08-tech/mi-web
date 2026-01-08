@@ -7,7 +7,7 @@ import { DetalleObra } from "./paginae/Bellas artes/DetalleObra";
 export const AppRouter = () => {
 
     return (
-        <BrowserRouter>
+        <BrowserRouter basename="/mi-web/">
 
         <Routes>
 

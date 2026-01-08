@@ -153,7 +153,7 @@ export const Acuarelas = () => {
                         >
                             <div className="w-full aspect-square overflow-hidden bg-gray-100 border border-black relative">
                                 <img 
-                                    src={`/pinturas/${obra.imagen}`}
+                                    src={`/mi-web/pinturas/${obra.imagen}`}
                                     alt={obra.titulo} 
                                     className="imagen-animada"
                                 />

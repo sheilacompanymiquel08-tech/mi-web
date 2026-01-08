@@ -68,7 +68,7 @@ export const DetalleObra = () => {
 
                     <div className="shadow-2xl">
                         <img 
-                            src={`/pinturas/${obra.imagen}`} 
+                            src={`/mi-web/pinturas/${obra.imagen}`} 
                             alt={obra.titulo}
                             className="w-full h-auto object-cover block"
                         />
